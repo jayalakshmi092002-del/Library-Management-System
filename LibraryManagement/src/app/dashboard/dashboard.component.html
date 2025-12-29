@@ -1,0 +1,61 @@
+<div class="header">
+  <h2>Available Books</h2>
+  <div class="actions">
+    <button class="btn add" (click)="addBook()">Add Books</button>
+    <button class="btn credentials">Credentials</button>
+  </div>
+</div>
+
+
+<!-- COUNT CARDS -->
+<div class="count-cards">
+
+  <div class="count-card total">
+    <h4>Total Books</h4>
+    <p>{{ totalBooks }}</p>
+  </div>
+
+  <div class="count-card availables">
+    <h4>Total Available Books</h4>
+    <p>{{ totalAvailable }}</p>
+  </div>
+
+  <div class="count-card taken">
+    <h4>Total Books Taken</h4>
+    <p>{{ totalTaken }}</p>
+  </div>
+
+  <div class="count-card returned">
+    <h4>Total Books Returned</h4>
+    <p>{{ totalReturned }}</p>
+  </div>
+
+</div>
+
+
+
+
+
+
+<div class="books-grid">
+  <div class="book-card" *ngFor="let book of books">
+
+    <img [src]="book.image" />
+
+    <h3>{{ book.title }}</h3>
+    <p class="desc">{{ book.description }}</p>
+
+    <p class="price">Free</p>
+
+    <p
+      class="status"
+      [class.available]="book.available"
+      [class.not-available]="!book.available">
+      {{ book.available ? 'Available in stock' : 'Not Available in stock' }}
+    </p>
+
+    <button class="edit" (click)="editBook(book)">Edit</button>
+    <button class="delete" (click)="deleteBook(book.id)">Delete</button>
+
+  </div>
+</div>

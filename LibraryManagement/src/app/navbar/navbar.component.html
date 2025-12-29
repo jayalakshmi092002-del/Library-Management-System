@@ -1,0 +1,27 @@
+
+<nav class="navbar">
+  <div class="logo">Library Management</div>
+
+  <div class="nav-center">
+    New Sale – Upto 40% Off
+  </div>
+
+  <div class="nav-actions">
+    <span class="nav-link">Exchange & Return</span>
+
+    <button class="btn login-btn"
+            *ngIf="!isLoggedIn"
+            (click)="openModal()">
+      SignUp/Login
+    </button>
+
+    <button class="btn logout-btn"
+            *ngIf="isLoggedIn"
+            (click)="logout()">
+      Logout
+    </button>
+  </div>
+</nav>
+
+
+

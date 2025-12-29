@@ -1,0 +1,41 @@
+
+<!-- LOGIN CARD -->
+<div class="login-container" *ngIf="showModal">
+  <div class="login-card">
+    <h2>Welcome to Library</h2>
+    <p>Login to continue</p>
+
+    <form [formGroup]="loginForm" (ngSubmit)="login()">
+
+      <input
+        type="email"
+        placeholder="Enter your email"
+        formControlName="email"
+      />
+
+      <input
+        type="password"
+        placeholder="Enter your password"
+        formControlName="password"
+      />
+
+      <select formControlName="role">
+        <option value="">Select Role</option>
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+      </select>
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+

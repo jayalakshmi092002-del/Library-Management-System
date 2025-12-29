@@ -1,0 +1,73 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e3a8a;
+  color: white;
+  padding: 12px 24px;
+}
+
+.nav-center {
+  font-weight: bold;
+}
+
+.nav-right a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-center {
+  font-size: 16px;
+  color: #facc15;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-link {
+  cursor: pointer;
+}
+
+.btn {
+  padding: 6px 14px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+
+/* LOGIN BUTTON HOVER */
+.login-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.login-btn:hover {
+  background: #1e40af;
+  transform: scale(1.05);
+}
+
+/* LOGOUT BUTTON HOVER */
+.logout-btn {
+  background: #dc2626;
+  color: white;
+}
+
+.logout-btn:hover {
+  background: #991b1b;
+  transform: scale(1.05);
+}
+
+
+

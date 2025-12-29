@@ -1,0 +1,45 @@
+
+<!-- NAVBAR keezha section -->
+<div class="user-container">
+
+  <!-- Top row : Title + Search -->
+  <div class="top-bar">
+    <h2 class="page-title">Available Books</h2>
+
+    <input
+      type="text"
+      placeholder="Search books..."
+      [(ngModel)]="searchText"
+      class="search-box"
+    />
+  </div>
+
+  <!-- Sub title -->
+  <h3 class="sub-title">Book List Show Here</h3>
+
+  <!-- Books Grid -->
+  <div class="books-grid">
+    <div class="book-card" *ngFor="let book of filteredBooks()">
+      <img [src]="book.image" alt="{{ book.title }}" />
+
+      <h4>{{ book.title }}</h4>
+      <p class="desc">{{ book.description }}</p>
+
+      <p class="price">Free</p>
+
+      <p
+        class="status"
+        [ngClass]="book.available ? 'available' : 'not-available'"
+      >
+        {{ book.available ? 'Available in stock' : 'Not Available in stock' }}
+      </p>
+
+      <button class="borrow-btn" [disabled]="!book.available">
+        Borrow
+      </button>
+    </div>
+  </div>
+</div>
+
+
+
